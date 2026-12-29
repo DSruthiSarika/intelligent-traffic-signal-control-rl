@@ -1,0 +1,4 @@
+controller,mean_queue,std_queue,mean_reward,mean_arrivals,mean_vehicles_served,mean_dropped_arrivals,mean_switches,mean_blocked_actions
+Fixed-time,8.544,1.13,-1030.72,265.38,260.6,0.0,11.0,0.0
+PPO,3.34,0.542,-420.81,265.38,269.11,0.0,40.0,80.0
+Q-learning,3.326,0.535,-419.145,265.38,269.08,0.0,39.93,78.91
